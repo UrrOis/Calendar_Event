@@ -1,0 +1,167 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+.navbar .navbar-brand {
+    color: white !important;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* Tambahkan background blur agar terlihat */
+.navbar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+}
+
+/* HERO AND CAROUSEL */
+.hero-carousel .carousel-image {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Masking/overlay pada carousel image untuk readability */
+.hero-carousel .carousel-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(0, 0, 0, 0.75) 0%,
+        rgba(0, 0, 0, 0.6) 50%,
+        rgba(0, 0, 0, 0.7) 100%
+    );
+    z-index: 1;
+}
+
+.hero-carousel .carousel-caption {
+    bottom: auto;
+    top: 40%;
+    transform: translateY(-20%);
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-carousel .carousel-caption h2 {
+    font-weight: 700;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+    font-size: 3rem;
+}
+
+.hero-carousel .carousel-caption p {
+    text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+    font-size: 1.1rem;
+}
+
+/* legacy hero class kept for backwards compatibility */
+.hero {
+    padding-top: 160px;
+    background: linear-gradient(
+        rgba(139, 0, 0, 0.8),
+        rgba(139, 0, 0, 0.8)
+    ), url('../assets/images/hero.jpg') center/cover no-repeat;
+}
+
+.hero h2 {
+    font-weight: 700;
+}
+
+.hero-card img {
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* EVENT SECTION */
+.section-light {
+    background: #f5f6f8;
+    padding: 80px 0;
+}
+
+.event-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15) !important;
+}
+
+.event-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* PARTNER */
+.partner-section {
+    padding: 80px 0;
+}
+
+.partner-item {
+    height: 60px;              /* tinggi area logo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.partner-item img {
+    max-height: 40px;          /* tinggi logo maksimal */
+    max-width: 120px;
+    object-fit: contain;
+    opacity: 0.8;
+    transition: 0.3s ease;
+}
+
+.partner-item img:hover {
+    opacity: 1;
+}
+
+/* BLOG */
+.blog-section {
+    padding: 80px 0;
+}
+
+.blog-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* EVENT DETAIL */
+.event-hero {
+    position: relative;
+    color: white;
+}
+.event-hero .btn {
+    z-index: 10;
+}
+.event-hero a.position-absolute {
+    text-decoration: none;
+}
+.event-hero .btn-sm {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+}
